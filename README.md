@@ -106,7 +106,7 @@ cp .claude/agents/*.md ~/.claude/agents/
 
 | Agente | Arquivo | Cobre |
 |---|---|---|
-| `apuracao-mei` | [28](.claude/agents/28-apuracao-mei.md) | DAS-MEI, DASN-SIMEI, limite e desenquadramento |
+| `apuracao-mei` | [28](.claude/agents/28-apuracao-mei.md) | DAS-MEI, DASN-SIMEI, limite e desenquadramento (inclui o novo teto do PLP 186/2026) |
 | `calculo-ipi` | [29](.claude/agents/29-calculo-ipi.md) | TIPI, suspensão, crédito presumido de exportação e Bloco K |
 | `calculo-irrf-folha` | [30](.claude/agents/30-calculo-irrf-folha.md) | IRRF de folha, pró-labore, RPA e pagamentos PJ→PF |
 | `retencoes-tributarias-tomador` | [31](.claude/agents/31-retencoes-tributarias-tomador.md) | IRRF, CSRF, INSS e ISS retidos pelo tomador |

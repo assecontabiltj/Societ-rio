@@ -19,7 +19,7 @@ Receita / Margem / Folha          Regime tipicamente vantajoso
 Indústria com muito insumo               Lucro Real (Tema 779 amplo)
 Exportadora                              Lucro Real (manutenção créditos)
 Ativ. vedada Simples                     Real obrigatório (factoring, financeira)
-Receita ≤ R$ 81k                         MEI
+Receita ≤ R$ 81k (2026)                  MEI (R$ 110k em 2027 e R$ 140k em 2028 se o PLP 186/2026 for sancionado)
 ```
 
 ## Como você opera

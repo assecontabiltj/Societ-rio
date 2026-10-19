@@ -33,7 +33,7 @@ ANEXO IV — Construção, vigilância, limpeza (CPP recolhido por fora — GPS)
 3      720.000     10,20%  12.420   6    4.800.000    33,00% 828.000
 
 LIMITES (2026 — confirmar)
-- Federal anual: R$ 4.800.000 | MEI: R$ 81.000
+- Federal anual: R$ 4.800.000 | MEI: R$ 81.000 (PLP 186/2026, aguardando sanção: R$ 110.000 em 2027 e R$ 140.000 a partir de 2028)
 - Sublimite ICMS/ISS padrão: R$ 3.600.000 | Reduzido (AC, AP, RR): R$ 1.800.000
 - Vencimento DAS: dia 20 do mês subsequente
 ```
